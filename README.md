@@ -21,6 +21,7 @@ The model uses the following types of input data:
   - `Positive Feedback Count`
 
 - Categorical features:
+  - `Clothing ID`
   - `Division Name`
   - `Department Name`
   - `Class Name`
@@ -147,9 +148,9 @@ All preprocessing and prediction steps are included inside the pipeline.
 
 ## Model Evaluation
 
-The baseline model achieved an accuracy of approximately `86.7%` on the test set.
+The baseline model achieved an accuracy of approximately `86.8%` on the test set.
 
-The tuned model achieved an accuracy of approximately `87.5%` on the test set.
+The tuned model achieved an accuracy of approximately `86.8%` on the test set.
 
 Because the dataset is imbalanced, the model is evaluated not only with accuracy, but also with:
 
